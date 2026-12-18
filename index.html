@@ -1,55 +1,13 @@
-<section class="contact-box" dir="rtl" aria-label="پەیوەندی کورد ئەجێنسی">
-  <a
-    href="https://wa.me/9647504945412"
-    class="contact-card whatsapp-card"
-    target="_blank"
-    rel="noopener noreferrer"
-    onclick="if (window.ttq) { ttq.track('Contact', { contents: [{ content_id: 'kurdagency_whatsapp_07504945412', content_type: 'product', content_name: 'Kurd Agency WhatsApp' }], value: 1, currency: 'USD' }); }"
-  >
-    <span class="contact-icon" aria-hidden="true">💬</span>
-    <span class="contact-meta">
-      <strong class="contact-title">پەیوەندی لە ڕێگەی وەتسئەپ</strong>
-      <small class="contact-sub">وەڵامدانەوەی خێرا • 07504945412</small>
-    </span>
-    <span class="contact-arrow" aria-hidden="true">←</span>
-  </a>
-
-  <a
-    href="viber://chat?number=%2B9647504945412"
-    class="contact-card viber-card"
-    target="_blank"
-    rel="noopener noreferrer"
-    onclick="if (window.ttq) { ttq.track('Contact', { contents: [{ content_id: 'kurdagency_viber_07504945412', content_type: 'product', content_name: 'Kurd Agency Viber' }], value: 1, currency: 'USD' }); }"
-  >
-    <span class="contact-icon" aria-hidden="true">💜</span>
-    <span class="contact-meta">
-      <strong class="contact-title">پەیوەندی لە ڕێگەی ڤایبەر</strong>
-      <small class="contact-sub">نامە و پەیوەندی • 07504945412</small>
-    </span>
-    <span class="contact-arrow" aria-hidden="true">←</span>
-  </a>
-
-  <a
-    href="tel:+9647504945412"
-    class="contact-card call-card"
-    onclick="if (window.ttq) { ttq.track('Contact', { contents: [{ content_id: 'kurdagency_call_07504945412', content_type: 'product', content_name: 'Kurd Agency Phone Call' }], value: 1, currency: 'USD' }); }"
-  >
-    <span class="contact-icon" aria-hidden="true">📞</span>
-    <span class="contact-meta">
-      <strong class="contact-title">پەیوەندی تەلەفونی</strong>
-      <small class="contact-sub">پەیوەندی ڕاستەوخۆ • 07504945412</small>
-    </span>
-    <span class="contact-arrow" aria-hidden="true">←</span>
-  </a>
-</section>
-
 <style>
   .contact-box {
     display: flex;
     flex-direction: column;
     gap: 12px;
+    width: 100%;
     max-width: 460px;
     margin: 16px auto;
+    padding: 0 12px;
+    box-sizing: border-box;
     font-family: inherit;
   }
 
@@ -57,34 +15,29 @@
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 14px 18px;
+    padding: 15px 16px;
     border-radius: 16px;
     text-decoration: none;
     color: #ffffff;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    backdrop-filter: blur(10px);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    background: #141923;
+    border: 1.5px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    -webkit-tap-highlight-color: transparent;
   }
 
-  .contact-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
-  }
-
-  .whatsapp-card:hover {
+  .whatsapp-card {
+    background: linear-gradient(135deg, #128c7e, #25d366);
     border-color: #25d366;
-    box-shadow: 0 12px 26px rgba(37, 211, 102, 0.22);
   }
 
-  .viber-card:hover {
-    border-color: #8f5db7;
-    box-shadow: 0 12px 26px rgba(143, 93, 183, 0.24);
+  .viber-card {
+    background: linear-gradient(135deg, #59267c, #8f5db7);
+    border-color: #a879d1;
   }
 
-  .call-card:hover {
+  .call-card {
+    background: linear-gradient(135deg, #0f172a, #0284c7);
     border-color: #38bdf8;
-    box-shadow: 0 12px 26px rgba(56, 189, 248, 0.22);
   }
 
   .contact-icon {
@@ -95,18 +48,8 @@
     place-items: center;
     font-size: 20px;
     flex-shrink: 0;
-  }
-
-  .whatsapp-card .contact-icon {
-    background: rgba(37, 211, 102, 0.18);
-  }
-
-  .viber-card .contact-icon {
-    background: rgba(143, 93, 183, 0.22);
-  }
-
-  .call-card .contact-icon {
-    background: rgba(56, 189, 248, 0.18);
+    background: rgba(0, 0, 0, 0.25);
+    color: #ffffff;
   }
 
   .contact-meta {
@@ -114,28 +57,41 @@
     flex-direction: column;
     text-align: right;
     flex: 1;
+    min-width: 0;
   }
 
   .contact-title {
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 700;
     line-height: 1.3;
+    color: #ffffff;
   }
 
   .contact-sub {
     font-size: 12px;
-    opacity: 0.8;
+    color: rgba(255, 255, 255, 0.92);
     margin-top: 2px;
   }
 
   .contact-arrow {
     font-size: 18px;
-    opacity: 0.75;
-    transition: transform 0.2s ease;
+    color: #ffffff;
+    flex-shrink: 0;
   }
 
-  .contact-card:hover .contact-arrow {
-    transform: translateX(-4px);
-    opacity: 1;
+  @media (max-width: 480px) {
+    .contact-box {
+      padding: 0 10px;
+      gap: 10px;
+    }
+
+    .contact-card {
+      padding: 14px;
+      border-radius: 14px;
+    }
+
+    .contact-title {
+      font-size: 15px;
+    }
   }
 </style>
